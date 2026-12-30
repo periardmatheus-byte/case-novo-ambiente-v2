@@ -1,0 +1,23 @@
+name: Testes do prototipo
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-eng
+      - run: pip install -r requirements.txt
+      - run: python testar.py exemplos/tabela_precos_ficticia.pdf
+      - run: python hibrido.py exemplos/tabela_precos_ficticia.pdf --ref leitura_visual.tsv --out saida_v2
+      - run: python comparar.py exemplos/Tabela_Precos_Extraida.xlsx saida_v2/resultado.json saida_v2/comparacao.json
+      - run: python gerar_excel.py saida_v2/comparacao.json saida_v2/Tabela_Precos_V2.xlsx
+      - run: python verificar_saida.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resultado-ficticio-v2
+          path: saida_v2/
