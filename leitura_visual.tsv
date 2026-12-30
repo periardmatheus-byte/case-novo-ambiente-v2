@@ -1,0 +1,25 @@
+pagina	codigo	produto	configuracao	variantes	precos
+2	JAT-01	Sofá Jatobá	2 lugares	Grade 1|Grade 2|Grade 3|Grade 4|Couro	9870|10540|11620|12380|15900
+2	JAT-02	Sofá Jatobá	3 lugares	Grade 1|Grade 2|Grade 3|Grade 4|Couro	12950|1389|15210|16240|20850
+2	JAT-03	Sofá Jatobá	3 lugares com chaise	Grade 1|Grade 2|Grade 3|Grade 4|Couro	17480|18750|20530|21920|28140
+2	CAM-01	Poltrona Cambará	Única	Grade 1|Grade 2|Grade 3|Grade 4|Couro	4290|4580|5040||7940
+2	ING-01	Poltrona Ingá	Com braços	Grade 1|Grade 2|Grade 3|Grade 4|Couro	3690|3940|4340|4630|5950
+2	ING-02	Poltrona Ingá	Sem braços	Grade 1|Grade 2|Grade 3|Grade 4|Couro	3150|3360|3700|3950|5080
+2	ARO-01	Chaise Aroeira	Única	Grade 1|Grade 2|Grade 3|Grade 4|Couro	6120|6540|7200|7690|9880
+2	IPE-01	Sofá Ipê	Módulo de canto	Grade 1|Grade 2|Grade 3|Grade 4|Couro	5980|6390|7040|7510|
+2	IPE-02	Sofá Ipê	Módulo central	Grade 1|Grade 2|Grade 3|Grade 4|Couro	4870|5200|5730|6110|7860
+3	IPE-03	Sofá Ipê	Módulo chaise	Grade 1|Grade 2|Grade 3|Grade 4|Couro	6640|7090|7810|8340|10720
+3	IPE-04	Sofá Ipê	Pufe do módulo	Grade 1|Grade 2|Grade 3|Grade 4|Couro	2380|2540|2800|2990|3840
+3	PER-01	Sofá Peroba	2 lugares	Grade 1|Grade 2|Grade 3|Grade 4|Couro	8640|9230|10170|10860|13960
+3	PER-02	Sofá Peroba	3 lugares	Grade 1|Grade 2|Grade 3|Grade 4|Couro	10980|11730|12920|13800|17730
+3	SEI-01	Pufe Seixo	Redondo Ø 50	Grade 1|Grade 2|Grade 3|Grade 4|Couro	1240|1320|1460|1560|2010
+3	SEI-02	Pufe Seixo	Redondo Ø 70	Grade 1|Grade 2|Grade 3|Grade 4|Couro	1690|1800|1990|2120|2730
+4	BAS-180	Mesa de jantar Basalto	180 × 90 × 76 cm	Freijó|Nogueira|Laca off-white	6850|7320|6240
+4	BAS-220	Mesa de jantar Basalto	220 × 100 × 76 cm	Freijó|Nogueira|Laca off-white	8190|8760|7450
+4	SAL-01	Cadeira Sálvia	48 × 55 × 82 cm	Freijó, tecido Grade 1|Freijó, tecido Grade 2|Freijó, couro|Nogueira, tecido Grade 1|Nogueira, tecido Grade 2|Nogueira, couro	1890|2040|2380|1990|2140|2480
+4	QUA-45	Mesa lateral Quartzo	Ø 45 × 55 cm	Mármore branco|Mármore Marquina|Travertino	2480|2690|2350
+4	ALE-65	Banqueta Alecrim	Assento a 65 cm (balcão)	Freijó|Preto fosco	1390|1480
+4	ALE-75	Banqueta Alecrim	Assento a 75 cm (bar)	Freijó|Preto fosco	1720|1560
+4	ARD-160	Aparador Ardósia	160 × 45 × 80 cm	Freijó|Nogueira|Laca colorida	5980|6420|
+5	JUC-01	Poltrona Juçara		Grade 1|Grade 2|Grade 3|Grade 4|Couro	5290|5640|6180||7350
+5	CAL-01	Mesa de centro Calcário		Freijó|Travertino	3780|4250
